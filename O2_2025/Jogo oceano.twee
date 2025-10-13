@@ -36,7 +36,7 @@ ou
 <br/><br/><br/>
 
 
-:: Continuar limpando {"position":"375,575","size":"100,100"}
+:: Continuar limpando [vassoura] {"position":"375,575","size":"100,100"}
 (link: "<img src='imagens/inicio.png' width='30'>")[
   (goto: "inicio")
 ]
@@ -139,7 +139,7 @@ ou
 <br/><br/><br/>
 
 
-:: Você não está nem aí e não presta atenção {"position":"375,425","size":"100,100"}
+:: Você não está nem aí e não presta atenção [exclamacao] {"position":"375,425","size":"100,100"}
 (link: "<img src='imagens/inicio.png' width='30'>")[
   (goto: "inicio")
 ]
@@ -175,7 +175,7 @@ Pela minha ideia genial."
 <br/><br/><br/>
 
 
-:: fazer um discurso sobre uma festa com muito chocolate {"position":"375,700","size":"100,100"}
+:: fazer um discurso sobre uma festa com muito chocolate [chocolate] {"position":"375,700","size":"100,100"}
 (link: "<img src='imagens/inicio.png' width='30'>")[
   (goto: "inicio")
 ]
@@ -337,7 +337,12 @@ tw-passage[tags~="inicio"] {
 tw-passage[tags~="peixe"],
 tw-passage[tags~="tartaruga"],
 tw-passage[tags~="tubarao"],
-tw-passage[tags~="baleia"] {
+tw-passage[tags~="baleia"],
+tw-passage[tags~="pinguim"],
+tw-passage[tags~="chocolate"],
+tw-passage[tags~="vassoura"],
+tw-passage[tags~="exclamacao"],
+tw-passage[tags~="pergaminho"]{
   background-color: rgba(0, 20, 40, 0.6);
   background-repeat: no-repeat;
   background-position: right bottom;
@@ -359,4 +364,16 @@ tw-passage[tags~="baleia"] {
 }
 tw-passage[tags~="pinguim"] {
   background-image: url("imagens/pinguim.png");
+}
+tw-passage[tags~="chocolate"] {
+  background-image: url("imagens/chocolate.png");
+}
+tw-passage[tags~="vassoura"] {
+  background-image: url("imagens/vassoura.png");
+}
+tw-passage[tags~="exclamacao"] {
+  background-image: url("imagens/exclamacao.png");
+}
+tw-passage[tags~="pergaminho"] {
+  background-image: url("imagens/pergaminho.png");
 }
