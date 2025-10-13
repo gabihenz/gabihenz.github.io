@@ -186,7 +186,7 @@ Então, decidimos:
 
 
 :: inicio [inicio] {"position":"100,50","size":"100,100"}
-<img src='imagens/fundo_inicio.png' style="max-width:100%;">
+<img src='imagens/fundo_inicio.jpeg' style="max-width:100%;">
 [[Jogar]]
 
 
@@ -257,7 +257,6 @@ if (!window.bgMusic) {
     }
   });
 }
-
 
 :: StoryStylesheet [stylesheet]
 tw-story {
