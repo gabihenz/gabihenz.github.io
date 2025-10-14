@@ -80,7 +80,8 @@ tw-link:active {
 }
 
 
-tw-passage[tags~="inicio"] {
+tw-passage[tags~="inicio"],
+tw-passage[tags~="creditos"]{
   text-align: center;
 }
 
@@ -92,7 +93,10 @@ tw-passage[tags~="pinguim"],
 tw-passage[tags~="chocolate"],
 tw-passage[tags~="vassoura"],
 tw-passage[tags~="exclamacao"],
-tw-passage[tags~="pergaminho"]{
+tw-passage[tags~="pergaminho"],
+tw-passage[tags~="palmas"],
+tw-passage[tags~="mapa_tubaroes"],
+tw-passage[tags~="garrafa"]{
   background-color: rgba(0, 20, 40, 0.6);
   background-repeat: no-repeat;
   background-position: right bottom;
@@ -126,6 +130,15 @@ tw-passage[tags~="exclamacao"] {
 }
 tw-passage[tags~="pergaminho"] {
   background-image: url("imagens/pergaminho.png");
+}
+tw-passage[tags~="garrafa"] {
+  background-image: url("imagens/garrafa.png");
+}
+tw-passage[tags~="palmas"] {
+  background-image: url("imagens/palmas.png");
+}
+tw-passage[tags~="mapa_tubaroes"] {
+  background-image: url("imagens/mapa_tubaroes.png");
 }</style><script role="script" id="twine-user-script" type="text/twine-javascript">if (!window.bgMusic) {
   window.bgMusic = new Audio("som/fundo.ogg");
   window.bgMusic.loop = true;
@@ -167,21 +180,21 @@ Olhamos o mapa que tinhamos achado e pensamos em:
 [[Ir para o X do mapa]]
 ou
 [[Continuar limpando]]
-&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="3" name="Créditos" tags="" position="225,925" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
-  (goto: &quot;inicio&quot;)
-]
-Roteiro
-Programação
-Ilustração
+&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="3" name="Créditos" tags="creditos" position="225,925" size="100,100">&lt;img src=&#39;imagens/creditos.png&#39; style=&quot;max-width:100%;&quot;&gt;
 
-GABRIELA SILVA HENZ 
-NATHALIE ROSSI LOUZI
-NICOLAS ROSSI LOUZI
+ROTEIRO
+PROGRAMAÇÃO
+ILUSTRAÇÃO
+
+&#39;&#39;Gabriela Silva Henz
+Nathalie Rossi Louzi
+Nicolas Rossi Louzi&#39;&#39;
 
 
 Ano
 2025
-&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="4" name="Groelândia" tags="baleia" position="375,300" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
+&lt;br/&gt;
+[[Jogar novamente-&gt;Jogar]]</tw-passagedata><tw-passagedata pid="4" name="Groelândia" tags="baleia" position="375,300" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
   (goto: &quot;inicio&quot;)
 ]
 Os amigos chegam na Groelândia. 
@@ -190,7 +203,7 @@ Lá encontram uma Baleia-da-groenlândia que chama seu melhor amigo o senhor Nar
 Você decide ir para a [[Antártica]]
 ou
 você decide seguir na [[Groelândia]]
-&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="5" name="Ir para a praia Pelicano" tags="" position="200,550" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
+&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="5" name="Ir para a praia Pelicano" tags="mapa_tubaroes" position="200,550" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
   (goto: &quot;inicio&quot;)
 ]
 De volta a Praia Pelicano procuramos amigos para ajudar a limpar a praia (areia e água).
@@ -222,9 +235,9 @@ A mulher fala que é Eugenie Clark, a dama tubarão, bióloga marinha, que nos c
  
  Decidimos voltar para a praia Pelicano e:
  
-[[fazer um discurso sobre uma festa com muito chocolate]]
+[[Fazer um discurso sobre uma festa com muito chocolate-&gt;fazer um discurso sobre uma festa com muito chocolate]]
 ou
-[[fazer um discurso conscientizando sobre a pesca ilegal]]
+[[Fazer um discurso conscientizando sobre a pesca ilegal-&gt;fazer um discurso conscientizando sobre a pesca ilegal]]
 &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="7" name="Jogar" tags="peixe" position="175,175" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
   (goto: &quot;inicio&quot;)
 ]
@@ -233,9 +246,9 @@ Somos três amigos na praia Pelicano, de férias. Eis que aparece um peixe, ele 
 
 Na borda da praia achamos uma garrafa que tinha dentro um papel. 
 
-[[investigar]]
+[[Investigar-&gt;investigar]]
 ou
-[[jogar a garrafa no mar]]
+[[Jogar a garrafa no mar-&gt;jogar a garrafa no mar]]
 &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="8" name="Você não está nem aí e não presta atenção" tags="exclamacao" position="375,425" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
   (goto: &quot;inicio&quot;)
 ]
@@ -244,7 +257,7 @@ Josefina percebe que nós ignoramos totalmente a situação e explica com mais c
 [[Você não está nem aí e não presta atenção de novo -&gt;Você não está nem aí e não presta atenção]] 
 ou
 [[Ir para a praia Pelicano]]
-&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="9" name="fazer um discurso conscientizando sobre a pesca ilegal" tags="" position="225,800" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
+&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="9" name="fazer um discurso conscientizando sobre a pesca ilegal" tags="palmas" position="225,800" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
   (goto: &quot;inicio&quot;)
 ]
 Um monte de pessoas aparecem e no final todos batem palmas.  
@@ -269,9 +282,9 @@ Pela minha ideia genial.&quot;
 ]
 Ninguém comparece ao discurso.
 Então, decidimos:
-[[fazer um discurso conscientizando sobre a pesca ilegal]]
+[[Fazer um discurso conscientizando sobre a pesca ilegal-&gt;fazer um discurso conscientizando sobre a pesca ilegal]]
 &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="11" name="inicio" tags="inicio" position="100,50" size="100,100">&lt;img src=&#39;imagens/fundo_inicio.jpeg&#39; style=&quot;max-width:100%;&quot;&gt;
-[[Jogar]]</tw-passagedata><tw-passagedata pid="12" name="investigar" tags="" position="200,300" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
+[[Jogar]]</tw-passagedata><tw-passagedata pid="12" name="investigar" tags="garrafa" position="200,300" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
   (goto: &quot;inicio&quot;)
 ]
 O papel dizia:
@@ -296,9 +309,9 @@ Uma tartagura que estava passando pegou a garrafa e jogou na sua cara.
 
 O que você faz:
 
-[[investigar]] 
+[[Investigar-&gt;investigar]]
 ou
-[[jogar novamente no mar]]
+[[Jogar novamente no mar-&gt;jogar novamente no mar]]
 &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata><tw-passagedata pid="14" name="jogar novamente no mar" tags="tartaruga" position="425,175" size="100,100">(link: &quot;&lt;img src=&#39;imagens/inicio.png&#39; width=&#39;30&#39;&gt;&quot;)[
   (goto: &quot;inicio&quot;)
 ]
@@ -310,9 +323,9 @@ E ela disse:
 
 O que você faz:
 
-[[investigar]] 
+[[Investigar-&gt;investigar]] 
 ou
-[[jogar novamente no mar]]
+[[Jogar novamente no mar-&gt;jogar novamente no mar]]
 &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;</tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!

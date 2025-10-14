@@ -50,22 +50,22 @@ ou
 <br/><br/><br/>
 
 
-:: Créditos {"position":"225,925","size":"100,100"}
-(link: "<img src='imagens/inicio.png' width='30'>")[
-  (goto: "inicio")
-]
-Roteiro
-Programação
-Ilustração
+:: Créditos [creditos] {"position":"225,925","size":"100,100"}
+<img src='imagens/creditos.png' style="max-width:100%;">
 
-GABRIELA SILVA HENZ 
-NATHALIE ROSSI LOUZI
-NICOLAS ROSSI LOUZI
+ROTEIRO
+PROGRAMAÇÃO
+ILUSTRAÇÃO
+
+''Gabriela Silva Henz
+Nathalie Rossi Louzi
+Nicolas Rossi Louzi''
 
 
 Ano
 2025
-<br/><br/><br/>
+<br/>
+[[Jogar novamente->Jogar]]
 
 
 :: Groelândia [baleia] {"position":"375,300","size":"100,100"}
@@ -81,7 +81,7 @@ você decide seguir na [[Groelândia]]
 <br/><br/><br/>
 
 
-:: Ir para a praia Pelicano {"position":"200,550","size":"100,100"}
+:: Ir para a praia Pelicano [mapa_tubaroes] {"position":"200,550","size":"100,100"}
 (link: "<img src='imagens/inicio.png' width='30'>")[
   (goto: "inicio")
 ]
@@ -118,9 +118,9 @@ A mulher fala que é Eugenie Clark, a dama tubarão, bióloga marinha, que nos c
  
  Decidimos voltar para a praia Pelicano e:
  
-[[fazer um discurso sobre uma festa com muito chocolate]]
+[[Fazer um discurso sobre uma festa com muito chocolate->fazer um discurso sobre uma festa com muito chocolate]]
 ou
-[[fazer um discurso conscientizando sobre a pesca ilegal]]
+[[Fazer um discurso conscientizando sobre a pesca ilegal->fazer um discurso conscientizando sobre a pesca ilegal]]
 <br/><br/><br/>
 
 
@@ -133,9 +133,9 @@ Somos três amigos na praia Pelicano, de férias. Eis que aparece um peixe, ele 
 
 Na borda da praia achamos uma garrafa que tinha dentro um papel. 
 
-[[investigar]]
+[[Investigar->investigar]]
 ou
-[[jogar a garrafa no mar]]
+[[Jogar a garrafa no mar->jogar a garrafa no mar]]
 <br/><br/><br/>
 
 
@@ -151,7 +151,7 @@ ou
 <br/><br/><br/>
 
 
-:: fazer um discurso conscientizando sobre a pesca ilegal {"position":"225,800","size":"100,100"}
+:: fazer um discurso conscientizando sobre a pesca ilegal [palmas] {"position":"225,800","size":"100,100"}
 (link: "<img src='imagens/inicio.png' width='30'>")[
   (goto: "inicio")
 ]
@@ -181,7 +181,7 @@ Pela minha ideia genial."
 ]
 Ninguém comparece ao discurso.
 Então, decidimos:
-[[fazer um discurso conscientizando sobre a pesca ilegal]]
+[[Fazer um discurso conscientizando sobre a pesca ilegal->fazer um discurso conscientizando sobre a pesca ilegal]]
 <br/><br/><br/>
 
 
@@ -190,7 +190,7 @@ Então, decidimos:
 [[Jogar]]
 
 
-:: investigar {"position":"200,300","size":"100,100"}
+:: investigar [garrafa] {"position":"200,300","size":"100,100"}
 (link: "<img src='imagens/inicio.png' width='30'>")[
   (goto: "inicio")
 ]
@@ -220,9 +220,9 @@ Uma tartagura que estava passando pegou a garrafa e jogou na sua cara.
 
 O que você faz:
 
-[[investigar]] 
+[[Investigar->investigar]]
 ou
-[[jogar novamente no mar]]
+[[Jogar novamente no mar->jogar novamente no mar]]
 <br/><br/><br/>
 
 
@@ -238,9 +238,9 @@ E ela disse:
 
 O que você faz:
 
-[[investigar]] 
+[[Investigar->investigar]] 
 ou
-[[jogar novamente no mar]]
+[[Jogar novamente no mar->jogar novamente no mar]]
 <br/><br/><br/>
 
 
@@ -330,7 +330,8 @@ tw-link:active {
 }
 
 
-tw-passage[tags~="inicio"] {
+tw-passage[tags~="inicio"],
+tw-passage[tags~="creditos"]{
   text-align: center;
 }
 
@@ -342,7 +343,10 @@ tw-passage[tags~="pinguim"],
 tw-passage[tags~="chocolate"],
 tw-passage[tags~="vassoura"],
 tw-passage[tags~="exclamacao"],
-tw-passage[tags~="pergaminho"]{
+tw-passage[tags~="pergaminho"],
+tw-passage[tags~="palmas"],
+tw-passage[tags~="mapa_tubaroes"],
+tw-passage[tags~="garrafa"]{
   background-color: rgba(0, 20, 40, 0.6);
   background-repeat: no-repeat;
   background-position: right bottom;
@@ -376,4 +380,13 @@ tw-passage[tags~="exclamacao"] {
 }
 tw-passage[tags~="pergaminho"] {
   background-image: url("imagens/pergaminho.png");
+}
+tw-passage[tags~="garrafa"] {
+  background-image: url("imagens/garrafa.png");
+}
+tw-passage[tags~="palmas"] {
+  background-image: url("imagens/palmas.png");
+}
+tw-passage[tags~="mapa_tubaroes"] {
+  background-image: url("imagens/mapa_tubaroes.png");
 }
